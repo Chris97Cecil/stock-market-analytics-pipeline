@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env
+
+# Airflow
+airflow/logs/
+airflow/plugins/__pycache__/
+
+# Local data
+data/*.csv
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# AWS credentials
+.aws/
