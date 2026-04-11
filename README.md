@@ -32,7 +32,10 @@ Stock Data Source / API
    Amazon Redshift (Warehouse)
         ↓
  Analytics / Reporting Layer
-Tech Stack
+
+
+Tech Stack:
+
 Python
 Apache Airflow
 Amazon S3
@@ -41,7 +44,10 @@ SQL
 Docker
 Pandas
 Boto3
-Project Structure
+
+
+Project Structure:
+
 stock-market-analytics-pipeline/
 │
 ├── airflow/              # Airflow DAGs and orchestration files
@@ -51,7 +57,10 @@ stock-market-analytics-pipeline/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
-Pipeline Flow
+
+
+Pipeline Flow:
+
 1. Data Ingestion
 
 Python-based ingestion scripts extract stock market data from the source API.
@@ -76,7 +85,10 @@ stock price trends
 portfolio analysis
 performance tracking
 historical comparisons
-Current Features
+
+
+Current Features:
+
 End-to-end pipeline structure using AWS services
 Automated workflow orchestration with Airflow
 Raw data storage in S3
@@ -89,7 +101,9 @@ dbt transformations
 Power BI dashboard
 data quality checks
 portfolio/risk analytics use cases
-Setup Instructions
+
+
+Setup Instructions:
 1. Clone the repository
 git clone https://github.com/Chris97Cecil/stock-market-analytics-pipeline.git
 cd stock-market-analytics-pipeline
@@ -116,11 +130,13 @@ Trigger the Airflow DAG and verify:
 data lands in S3
 data is loaded into Redshift
 warehouse tables are populated
+
 Example Use Cases
 monitor stock price changes over time
 analyze sector-level movement
 compare performance across selected tickers
 build analytics dashboards on top of Redshift tables
+
 Key Learning Outcomes
 
 This project demonstrates hands-on experience with:
